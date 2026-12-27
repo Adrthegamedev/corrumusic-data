@@ -35,6 +35,15 @@ Description: |-
     Organizational "albums" for grouping tracks that have been referenced by other tracks or featured in games. Though these aren't real album releases, they contain lots of interesting music and media that have become part of the corru musical landscape!
 ---
 Group: corru.works
+Closely Linked Artists:
+- corru.works
 URLs:
 - https://corruworks.bandcamp.com/
 - https://soundcloud.com/corruworks
+---
+Group: NoisyRejects
+Closely Linked Artists:
+- NoisyRejects
+URLs:
+- https://soundcloud.com/noisyrejects
+- https://noisyrejects.bandcamp.com/

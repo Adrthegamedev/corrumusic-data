@@ -84,12 +84,14 @@ URLs:
 ---
 Track: Storm Approaching
 Duration: 2:40
+Date First Released: October 3, 2025
 URLs:
 - https://corruworks.bandcamp.com/track/storm-approaching-2
 - https://soundcloud.com/corruworks/storm-approaching 
 ---
 Track: Overgrown Grave
 Duration: 3:42
+Date First Released: October 3, 2025
 Artists:
 - saiiko2
 URLs:
@@ -98,6 +100,7 @@ URLs:
 ---
 Track: Oppressive Gloom
 Duration: 3:42
+Date First Released: October 3, 2025
 Artists:
 - saiiko2
 URLs:
@@ -106,12 +109,19 @@ URLs:
 ---
 Track: Fragment of Joy
 Duration: 3:36
+Date First Released: October 3, 2025
 Referenced Tracks:
 - track:extra-desired-joy
 - launchpad
 URLs:
 - https://corruworks.bandcamp.com/track/fragment-of-joy
 - https://soundcloud.com/corruworks/better-times 
+Commentary: |-
+    <i>NoisyRejects:</i> (The Embassy)
+    i think it is incredibly potent how better times completely represents itself as a good memory
+    nothing in it points to the bad stuff that happens, not a single part
+    there is a striking sort of transaction that happened between us and corru when the song for that memory was being made, where our system made [[track:extra-desired-joy|a song that more focuses on that melancholy someone coming to this point would feel]], and corru very purposefully instead wanted to make a song that focuses entirely on the happiness of the memory
+    such to say the memory being completely happy itself does so much for stabbing you in your heart
 ---
 Aside Section: Hidden tracks
 Directory: hidden-tracks-e4
@@ -152,6 +162,7 @@ Directory: hidden-tracks-e4add1
 ---
 Track: EXTRA::"Overgrown Grave"::FULL SPEED
 Duration: 2:57
+Date First Released: October 3, 2025
 Artists:
 - saiiko2
 Referenced Tracks:
@@ -159,6 +170,7 @@ Referenced Tracks:
 ---
 Track: EXTRA::"Oppressive Gloom"::FULL SPEED
 Duration: 2:57
+Date First Released: October 3, 2025
 Referenced Tracks:
 - Oppressive Gloom
 Artists:

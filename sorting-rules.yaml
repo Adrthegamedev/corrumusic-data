@@ -18,3 +18,8 @@ Message: Sort References Beyond Corru alphabetically
 Sort Documents: album/references-beyond-corru.yaml
 By Properties: [name, directory]
 Select Documents Under: Section
+---
+Message: Sort More from the Composers alphabetically
+Sort Documents: album/more-from-the-composers.yaml
+By Properties: [name, directory]
+Select Documents Under: Section
