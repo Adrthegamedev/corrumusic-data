@@ -5,7 +5,7 @@ Artists:
 - corru.works
 Cover Artwork:
 - Label: Cover
-  File Extension: gif
+  File Extension: png
   Artists:
   - corru.works
 - Label: Cover (Effigies)
@@ -69,6 +69,7 @@ Referenced Tracks:
 Track: Inner World
 Duration: 2:59
 Date First Released: November 23, 2023
+Color: '#FFFF00'
 URLs:
 - https://corruworks.bandcamp.com/track/inner-world
 - https://soundcloud.com/corruworks/inner-world
@@ -76,6 +77,7 @@ URLs:
 Track: Breaking Free
 Duration: 3:47
 Date First Released: March 19, 2024
+Color: '#FF0066'
 Artists:
 - saiiko2
 - corru.works
@@ -90,6 +92,7 @@ Referenced Tracks:
 Track: Hostile Rewrite
 Duration: 2:56
 Date First Released: March 19, 2024
+Color: '#FF0066'
 URLs:
 - https://corruworks.bandcamp.com/track/hostile-rewrite
 - https://soundcloud.com/corruworks/hostile-rewrite
@@ -101,6 +104,7 @@ Referenced Tracks:
 Track: Daemons
 Duration: 3:10
 Date First Released: March 19, 2024
+Color: '#FF0066'
 Artists:
 - saiiko2
 URLs:
@@ -114,12 +118,14 @@ Referenced Tracks:
 Aside Section: Hidden tracks
 ---
 Track: AMBIENCE::"November"
-Date First Released: November 23, 2023
 Duration: 2:01
+Date First Released: November 23, 2023
+Color: '#FFFF00'
 ---
 Track: AMBIENCE::"Waking Dream"
-Date First Released: November 23, 2023
 Duration: 1:32
+Date First Released: November 23, 2023
+Color: '#FFFF00'
 Artists:
 - corru.works
 - Oliver Buckland
@@ -131,5 +137,6 @@ Sampled Tracks:
 Track: AMBIENCE::"Abyss"
 Duration: 2:49
 Date First Released: January 21, 2025
+Color: '#FFFF00'
 Referenced Tracks:
 - Upsweep

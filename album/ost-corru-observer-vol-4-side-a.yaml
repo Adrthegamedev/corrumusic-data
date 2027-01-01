@@ -85,6 +85,7 @@ URLs:
 Track: Storm Approaching
 Duration: 2:40
 Date First Released: October 3, 2025
+Color: '#FFFF00'
 URLs:
 - https://corruworks.bandcamp.com/track/storm-approaching-2
 - https://soundcloud.com/corruworks/storm-approaching 
@@ -92,6 +93,7 @@ URLs:
 Track: Overgrown Grave
 Duration: 3:42
 Date First Released: October 3, 2025
+Color: '#FFFF00'
 Artists:
 - saiiko2
 URLs:
@@ -101,6 +103,7 @@ URLs:
 Track: Oppressive Gloom
 Duration: 3:42
 Date First Released: October 3, 2025
+Color: '#FFFF00'
 Artists:
 - saiiko2
 URLs:
@@ -110,6 +113,7 @@ URLs:
 Track: Fragment of Joy
 Duration: 3:36
 Date First Released: October 3, 2025
+Color: '#FFFF00'
 Referenced Tracks:
 - track:extra-desired-joy
 - launchpad
@@ -163,6 +167,7 @@ Directory: hidden-tracks-e4add1
 Track: EXTRA::"Overgrown Grave"::FULL SPEED
 Duration: 2:57
 Date First Released: October 3, 2025
+Color: '#FFFF00'
 Artists:
 - saiiko2
 Referenced Tracks:
@@ -171,6 +176,7 @@ Referenced Tracks:
 Track: EXTRA::"Oppressive Gloom"::FULL SPEED
 Duration: 2:57
 Date First Released: October 3, 2025
+Color: '#FFFF00'
 Referenced Tracks:
 - Oppressive Gloom
 Artists:

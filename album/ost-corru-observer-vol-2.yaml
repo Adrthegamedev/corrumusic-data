@@ -5,12 +5,12 @@ Artists:
 - corru.works
 Cover Artwork:
 - Label: Cover
-  File Extension: gif
+  File Extension: png
   Artists:
   - corru.works
 - Label: Cover (BSTRD)
   Directory: bstrd
-  File Extension: gif
+  File Extension: png
   Artists:
   - corru.works
 Color: '#FF00FF'
@@ -66,6 +66,7 @@ URLs:
 ---
 Track: Outside Interference 
 Duration: 1:12
+Color: '#FF0066'
 Referenced Tracks:
 - BSTRD
 URLs:
@@ -74,12 +75,14 @@ URLs:
 ---
 Track: BSTRD 
 Duration: 2:11
+Color: '#FF0066'
 URLs:
 - https://corruworks.bandcamp.com/track/bstrd-2
 - https://soundcloud.com/corruworks/bstrd
 ---
 Track: BSTRD::METHODICAL 
 Duration: 2:55
+Color: '#FF0066'
 Referenced Tracks:
 - BSTRD
 URLs:
